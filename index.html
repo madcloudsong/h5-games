@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0c1016">
+<meta name="description" content="Cloudy 游戏厅，打开浏览器就能玩的单页 H5 游戏合集。首作《潮刃 · 第七潮闸》，在雨雪变幻的港区挥剑破坏场景，挑战白翼机甲。">
+<meta property="og:title" content="Cloudy 游戏厅 · 潮刃">
+<meta property="og:description" content="一页 H5，一场机甲大战。支持键鼠与触控。">
+<meta property="og:image" content="https://madcloudsong.github.io/h5-games/assets/tidebreaker/gallery/duel.jpg">
+<title>Cloudy 游戏厅 · 单页 H5 游戏</title>
+<link rel="icon" href="./assets/pad.svg" type="image/svg+xml">
+<link rel="preload" as="image" href="./assets/tidebreaker/rain.webp" fetchpriority="high">
+<link rel="stylesheet" href="./arcade.css">
+<script defer src="./games.js"></script>
+<script defer src="./arcade.js"></script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+ <symbol id="heart" viewBox="0 0 24 24"><path d="M12 21 3.8 13a5.9 5.9 0 0 1 8.2-8.47A5.9 5.9 0 0 1 20.2 13z"/></symbol>
+ <symbol id="play" viewBox="0 0 24 24"><path d="M6 4.5q0-2.4 2.1-1.2l12 7.42q2 1.27 0 2.56l-12 7.42Q6 22 6 19.5Z" fill="currentColor" stroke="none"/></symbol>
+ <symbol id="controller" viewBox="0 0 24 24"><path d="M8 16h8l2.53 2.79A2.62 2.62 0 0 0 23 16.54l-1.68-7.73A5 5 0 0 0 16.44 5H7.56a5 5 0 0 0-4.88 3.81L1 16.54a2.62 2.62 0 0 0 4.47 2.25Z"/><path d="M5.6 10.7h4m-2-2v4M15 11.7h.1M18 9.5h.1" stroke-width="2.3"/></symbol>
+ <symbol id="github" viewBox="0 0 24 24"><path d="M8.6 20.6C3.2 22.1 4.8 17.8 2 17m14 5.1v-3.8c.02-1.2-.38-1.9-1.1-2.44 3.64-.4 6.6-1.74 6.6-6.37 0-1.42-.55-2.59-1.5-3.55.16-.47.66-1.92-.16-3.75-1 .02-2.59.74-4.07 1.74a14.4 14.4 0 0 0-7.6 0C6.8 2.93 5.2 2.2 4.1 2.2c-.8 1.82-.25 3.27-.1 3.74-.94.96-1.52 2.13-1.52 3.55 0 4.62 3.01 5.98 6.65 6.37-.73.55-1.14 1.48-1.14 2.44v3.8"/></symbol>
+ <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></symbol>
+ <symbol id="share" viewBox="0 0 24 24"><circle cx="6" cy="12" r="3"/><circle cx="18" cy="5" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.5 10.4 6.9-3.9m-6.9 7.1 6.9 3.9"/></symbol>
+ <symbol id="rain" viewBox="0 0 24 24"><path d="M5 15a4.5 4.5 0 0 1 .58-8.8 6.25 6.25 0 0 1 12.1.93A4.4 4.4 0 0 1 19.1 15M10 12.8l-3.5 6.6m7.2-6.6-4.6 8.7m8.3-8.4-3.8 7.2"/></symbol>
+ <symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="5"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2"/></symbol>
+ <symbol id="snow" viewBox="0 0 24 24"><path d="M12 1v22m-3-20 3 3 3-3m-6 18 3-3 3 3M2 6l20 12M3 9l3.6-.3L5.2 5M19 19l-1.4-3.7 3.6-.3M2 18 22 6M5 19l1.4-3.7L3 15M21 9l-3.6-.3L19 5"/></symbol>
+ <symbol id="night" viewBox="0 0 24 24"><path d="M20.8 14.4A9.4 9.4 0 0 1 9.6 3.2a9.3 9.3 0 1 0 11.2 11.2Z"/><path d="M17 2v7m-3.5-3.5h7M21 9v3m-1.5-1.5h3"/></symbol>
+ <symbol id="keyboard" viewBox="0 0 24 24"><rect x="1.5" y="5" width="21" height="14" rx="2.5"/><path d="M5 9h.2m3.3 0h.2m3.3 0h.2m3.3 0h.2m3.3 0h.2M5 12h.2m3.3 0h.2m3.3 0h.2m3.3 0h.2m3.3 0h.2M8 15h8"/></symbol>
+ <symbol id="mobile" viewBox="0 0 24 24"><rect x="5.5" y="1.5" rx="3" width="13" height="21"/><path d="M11 19h2"/></symbol>
+ <symbol id="download" viewBox="0 0 24 24"><path d="M12 2v13m-6-5 6 6 6-6M3 15v5q0 1 1 1h16q1 0 1-1v-5"/></symbol>
+</svg>
+<header><div class="top wrap">
+ <a href="./" class="brand"><img src="./assets/pad.svg" width="46" height="39" alt=""><strong>Cloudy</strong><span>游戏厅</span></a>
+ <nav aria-label="游戏分类"><button aria-pressed="true" id="library">游戏库</button><button aria-pressed="false" id="favorites">我的收藏</button></nav>
+ <a href="https://github.com/madcloudsong/h5-games" rel="noopener" target="_blank" class="git" aria-label="GitHub 仓库"><svg><use href="#github"/></svg><span>GitHub</span></a>
+</div></header>
+<main class="wrap">
+ <h1 class="silent">Cloudy 单页 H5 游戏库</h1>
+ <div id="shelf"></div>
+ <div id="empty" hidden><svg><use href="#heart"/></svg><h2>还没有收藏的游戏</h2><p>在游戏卡片上点一下爱心，就能在这里找到它。</p><button class="primary" id="all">浏览游戏库</button></div>
+ <noscript><p>请启用 JavaScript 以加载游戏。<a href="./games/tidebreaker/">打开《潮刃 · 第七潮闸》</a></p></noscript>
+</main>
+<template id="entry">
+<article>
+ <section class="poster">
+  <img class="scene" alt="" decoding="async" fetchpriority="high">
+  <div class="copy">
+   <div class="type"><i></i><span class="genre"></span></div>
+   <h2><img class="title" alt=""><span class="subtitle"></span></h2>
+   <p class="intro"></p>
+   <div class="actions">
+    <a class="primary launch"><svg><use href="#play"/></svg>开始游戏</a>
+    <button class="controls secondary"><svg><use href="#controller"/></svg>玩法说明</button>
+    <button aria-label="收藏游戏" class="like square" title="收藏游戏" aria-pressed="false"><svg><use href="#heart"/></svg></button>
+   </div>
+   <div class="support"><svg><use href="#keyboard"/></svg>键鼠<span></span><svg><use href="#mobile"/></svg>触控<i></i><small class="size"></small></div>
+  </div>
+  <div class="weather" role="group" aria-label="选择游戏开场天气"><span>开场天气</span></div>
+ </section>
+ <div class="bar"><h3>实机片段</h3><span class="line"></span><button class="share"><svg><use href="#share"/></svg>分享游戏</button><a class="download" download><svg><use href="#download"/></svg>下载单页</a></div>
+ <div class="clips"></div>
+</article>
+</template>
+<footer class="wrap"><span>Cloudy &nbsp; / &nbsp; H5 游戏厅</span><button id="about">关于游戏厅</button></footer>
+<dialog id="box"><div class="sheet"><div class="head"><h2 id="heading"></h2><button class="dismiss" aria-label="关闭"><svg><use href="#close"/></svg></button></div><div id="body"></div></div></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

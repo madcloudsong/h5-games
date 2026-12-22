@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 128">
+<title>潮刃</title>
+<defs><linearGradient id="steel" x2="0" y2="1"><stop stop-color="#fff"/><stop offset=".68" stop-color="#f8fbff"/><stop offset="1" stop-color="#b3c7dc"/></linearGradient></defs>
+<g fill="url(#steel)" transform="matrix(1 0 -.173 1 24 0)">
+<path d="M4 8 33 16 28 34 2 19Zm-5 31 30 7-5 18L0 52ZM-5 102 29 68 14 116l-20 5Z"/>
+<path d="M33 17h19V5l19-3-1 15h16L84 31H69l-1 8h14l-3 45H66l-1 7h17L76 105H64l-2 19-19-5 2-14H25l6-14h15l1-7H31l3-45h16l1-8H31ZM50 50l-1 6h17l1-6Zm-1 16-1 6h17l1-6Z" fill-rule="evenodd"/>
+<path fill-rule="evenodd" d="M89 9 143 7l-3 102-9 12-25-6-4-13h18l1-23h-18q-3 21-19 41l-16-2c13-17 18-41 19-66Zm17 15-1 13h18l1-13ZM105 51l-1 14h18l1-14Z"/>
+<path d="M157 16 277 8 266 98l-19 24-45-14-8-16 45 5 8-68-25 1c-5 48-27 80-78 93l-9-4q51-33 61-87l-49 1z"/>
+<path d="m153 39 89 38-12 18-78-48Z" fill="#ffc149"/>
+<path d="M144 88 287 0 181 81Z" opacity=".96"/>
+</g></svg>
