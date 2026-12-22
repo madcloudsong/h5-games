@@ -18,6 +18,10 @@
 - 手机用左侧摇杆移动，右侧按钮战斗。滑动空白处转镜头，双指缩放。推荐横屏。
 - 需要支持 WebGL 2 的浏览器。点击「下载单页」可以保存约 11.7 MiB 的 HTML 文件，内含游戏代码、场景、模型、贴图和声音。电脑可直接离线打开。手机文件预览器可能限制脚本，建议使用在线入口。
 
+### 实机与制作对照
+
+[岗房拆除动图](assets/tidebreaker/gallery/collapse.gif) · [两档水面倒影对比](assets/tidebreaker/gallery/reflection.jpg) · [锁定时横移的修正前后](assets/tidebreaker/gallery/steering.jpg)
+
 ## 目录和维护
 
 网站由 GitHub Pages 从 `main` 分支根目录发布，无须构建。所有资源使用相对路径，支持项目子目录和独立域名。
