@@ -1,8 +1,10 @@
 # Cloudy 游戏厅
 
-[打开游戏厅](https://madcloudsong.github.io/h5-games/) · [直接玩《潮刃》](https://madcloudsong.github.io/h5-games/games/tidebreaker/)
+[GitHub Pages](https://madcloudsong.github.io/h5-games/) · [GPT Sites](https://cloudy-h5-games.cloudysong.chatgpt.site/) · [直接玩《潮刃》](https://madcloudsong.github.io/h5-games/games/tidebreaker/)
 
 这里收录打开浏览器就能玩的单页 H5 游戏。首页只加载封面和玩法介绍。点卡片可选择开场天气、收藏游戏，或保存完整的单页文件。
+
+<a href="https://madcloudsong.github.io/h5-games/"><img width="164" height="164" src="assets/play.png" alt="扫码打开 Cloudy 游戏厅"></a>
 
 ## 01　潮刃 · 第七潮闸
 
