@@ -11,9 +11,9 @@
 <title>Cloudy 游戏厅 · 单页 H5 游戏</title>
 <link rel="icon" href="./assets/pad.svg" type="image/svg+xml">
 <link rel="preload" as="image" href="./assets/tidebreaker/rain.webp" fetchpriority="high">
-<link rel="stylesheet" href="./arcade.css">
-<script defer src="./games.js"></script>
-<script defer src="./arcade.js"></script>
+<link rel="stylesheet" href="./arcade.css?v=editions1">
+<script defer src="./games.js?v=editions1"></script>
+<script defer src="./arcade.js?v=editions1"></script>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -40,7 +40,7 @@
  <h1 class="silent">Cloudy 单页 H5 游戏库</h1>
  <div id="shelf"></div>
  <div id="empty" hidden><svg><use href="#heart"/></svg><h2>还没有收藏的游戏</h2><p>在游戏卡片上点一下爱心，就能在这里找到它。</p><button class="primary" id="all">浏览游戏库</button></div>
- <noscript><p>请启用 JavaScript 以加载游戏。<a href="./games/tidebreaker/">打开《潮刃 · 第七潮闸》</a></p></noscript>
+ <noscript><p>请启用 JavaScript 以加载游戏。《潮刃 · 第七潮闸》 <a href="./games/tidebreaker/">原版</a> · <a href="./games/tidebreaker-lite/">轻量版</a></p></noscript>
 </main>
 <template id="entry">
 <article>
@@ -50,6 +50,7 @@
    <div class="type"><i></i><span class="genre"></span></div>
    <h2><img class="title" alt=""><span class="subtitle"></span></h2>
    <p class="intro"></p>
+   <div class="editions" role="group" aria-label="选择游戏版本" hidden></div>
    <div class="actions">
     <a class="primary launch"><svg><use href="#play"/></svg>开始游戏</a>
     <button class="controls secondary"><svg><use href="#controller"/></svg>玩法说明</button>

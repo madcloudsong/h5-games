@@ -1,6 +1,10 @@
 // One object per game, with paths relative to the catalogue.
 window.arcadeGames=[{
- id:'tidebreaker',name:'潮刃',subtitle:'第七潮闸',size:'11.7 MiB',genre:'单页 H5  /  3D 动作 RPG',
+ id:'tidebreaker',name:'潮刃',subtitle:'第七潮闸',genre:'单页 H5  /  3D 动作 RPG',
+ editions:[
+  {id:'original',label:'原版',size:'12.30 MB',material:'照片材质'},
+  {id:'lite',label:'轻量版',size:'1.13 MB',material:'纯程序化',folder:'tidebreaker-lite'}
+ ],
  description:'劈开路障，砍倒大树，拆掉岗房。冲过两批巡防机的封锁，迎战白翼机甲「天衡」。',
  cover:'rain',weathers:[['sun','晴天'],['rain','雨天'],['snow','雪天'],['night','星夜']],
  clips:[
